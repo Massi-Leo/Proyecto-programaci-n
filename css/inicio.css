@@ -1,0 +1,133 @@
+.inicio-grid {
+    display: grid;
+    grid-template-columns: 1fr 480px;
+    column-gap: 40px;
+    row-gap: 28px;
+    align-items: start;
+}
+
+.intro-texto-bloque {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.intro-texto-bloque h1 {
+    text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.35);
+}
+
+.intro-subtitulo {
+    margin-top: 12px;
+    font-size: 1.15rem;
+}
+
+.intro-texto {
+    text-indent: 20px;
+    line-height: 1.6;
+}
+
+.carrusel {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 100%;
+    margin-top: 32px;
+}
+
+.imagen-receta {
+    width: 100%;
+    height: 360px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+    display: block;
+}
+
+.carrusel-controles {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.btn-carrusel {
+    background-color: rgba(184, 93, 24, 0.9);
+    color: white;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-carrusel:hover {
+    background-color: rgb(115, 47, 9);
+}
+
+.acordeon-receta {
+    grid-column: 1;
+    grid-row: 2;
+    max-width: 100%;
+}
+
+.bloque-seccion {
+    margin-bottom: 24px;
+}
+
+.btn-receta {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 15px;
+    background-color: rgba(184, 93, 24, 0.9);
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.25s ease;
+}
+
+.btn-receta:hover {
+    background-color: rgb(115, 47, 9);
+    transform: translateY(-2px);
+}
+
+.lista-ingredientes,
+.preparacion-section ol {
+    padding-left: 24px;
+    line-height: 1.6;
+}
+
+.preparacion-section li {
+    margin-bottom: 14px;
+}
+
+@media (max-width: 900px) {
+    .inicio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-texto-bloque,
+    .carrusel,
+    .acordeon-receta {
+        grid-column: 1;
+        grid-row: auto;
+        margin-top: 0;
+    }
+
+    .imagen-receta {
+        height: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-receta {
+        max-width: 100%;
+    }
+}

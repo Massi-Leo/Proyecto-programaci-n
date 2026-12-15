@@ -1,0 +1,71 @@
+.catalogo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.82);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 14px 16px;
+}
+
+.tag {
+    display: inline-block;
+    background: rgba(184, 93, 24, 0.16);
+    color: rgb(115, 47, 9);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.card h2,
+.precio {
+    color: rgb(115, 47, 9);
+}
+
+.card h2 {
+    margin: 8px 0 4px;
+    font-size: 1.15rem;
+}
+
+.precio {
+    margin: 0;
+    font-weight: 700;
+}
+
+.detalle {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(115, 47, 9, 0.2);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.detalle p {
+    margin: 6px 0;
+}
+
+.centro {
+    text-align: center;
+    margin-top: 24px;
+}
