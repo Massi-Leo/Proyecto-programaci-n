@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receta de Flan de Huevo Casero</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/inicio.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-contenido">
+            <a href="index.html" class="marca">Flan &amp; Postres Caseros</a>
+            <button type="button" id="btn-menu" class="btn-menu" aria-label="Abrir menú"
+                aria-expanded="false">☰</button>
+            <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link activo" aria-current="page">Inicio</a>
+                <a href="productos.html" class="nav-link">Productos</a>
+                <a href="nosotros.html" class="nav-link">Nosotros</a>
+                <a href="galeria.html" class="nav-link">Galería</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor-principal inicio-grid">
+        <section class="intro-texto-bloque">
+            <h1>¿Cómo preparar Flan Casero en simples pasos?</h1>
+            <h2 class="intro-subtitulo">Sigue esta receta simple para hacerlo.</h2>
+            <p class="intro-texto">El flan de huevo es un postre tradicional y popular en muchas culturas alrededor
+                del mundo. Es un postre de textura suave y delicada, hecho principalmente con huevos, leche y
+                azúcar,
+                aunque pueden haber variaciones en los ingredientes y métodos de preparación según la región.</p>
+            <a href="productos.html" class="btn-cta">Ver Catálogo de Productos</a>
+        </section>
+
+        <div class="carrusel">
+            <img id="imagen-carrusel" class="imagen-receta" src="Carrucel/imagen_1.jpg" alt="Flan de huevo casero">
+            <div class="carrusel-controles">
+                <button type="button" id="btn-anterior" class="btn-carrusel">Anterior</button>
+                <button type="button" id="btn-pausa" class="btn-carrusel">Pausar</button>
+                <button type="button" id="btn-siguiente" class="btn-carrusel">Siguiente</button>
+            </div>
+        </div>
+
+        <div class="acordeon-receta">
+            <div class="bloque-seccion">
+                <button type="button" class="btn-receta" data-abrir="seccion-ingredientes">Ver Ingredientes</button>
+                <section class="ingredientes-section oculto" id="seccion-ingredientes">
+                    <h2 class="titulo-seccion">Ingredientes!</h2>
+                    <p class="porciones-texto">(Rinde para 8 porciones)</p>
+                    <ul class="lista-ingredientes">
+                        <li>1 taza de azúcar (para el caramelo)</li>
+                        <li>1L de leche</li>
+                        <li>8 huevos</li>
+                        <li>10 cdas de azúcar</li>
+                        <li>½ cdita de esencia de vainilla</li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="bloque-seccion">
+                <button type="button" class="btn-receta" data-abrir="seccion-preparacion">Ver Preparación</button>
+                <section class="preparacion-section oculto" id="seccion-preparacion">
+                    <h2 class="titulo-seccion">Preparación!</h2>
+                    <h3>Para el caramelo:</h3>
+                    <ol>
+                        <li>Colocar el azúcar en una sartén y llevar a fuego moderado, revolviendo constantemente con
+                            una cuchara de madera hasta que adquiera color amarronado. Retirar del fuego y verter el
+                            caramelo en el molde donde se va a cocinar el flan.</li>
+                        <li>Cubrir todo el molde con el caramelo y dejar enfriar.</li>
+                    </ol>
+                    <h3>Para el flan:</h3>
+                    <ol>
+                        <li>Mezclar los huevos con el azúcar en un bowl. Hervir la leche y unirla con los huevos.
+                            Agregar la Esencia artificial de Vainilla Alicante para perfumar la mezcla.</li>
+                        <li>Verter la mezcla en el molde con caramelo y cubrir con papel aluminio.</li>
+                        <li>Cocinar el flan a baño María en horno medio durante 35 minutos aproximadamente. Cuidar que
+                            no
+                            hierva el agua del baño María para que el flan quede firme y sin agujeros.</li>
+                        <li>Sacar el flan del horno, retirarlo del baño María y dejarlo enfriar en el molde para que el
+                            caramelo se impregne bien.</li>
+                        <li>Refrigerar por unas 2 horas y luego desmoldarlo.</li>
+                    </ol>
+                </section>
+            </div>
+
+            <div class="bloque-seccion">
+                <button type="button" class="btn-receta" data-abrir="seccion-recetas">Ver Recetas</button>
+                <section class="recetas-section oculto" id="seccion-recetas">
+                    <h2 class="titulo-seccion">Otras Recetas Populares</h2>
+                    <div class="tarjetas-recetas">
+                        <div class="tarjeta-receta">
+                            <h3>Chocotorta</h3>
+                            <p>Fácil, rápida y sin horno. Capas de galletitas con dulce de leche y queso crema.</p>
+                        </div>
+                        <div class="tarjeta-receta">
+                            <h3>Budín de Pan</h3>
+                            <p>Postre clásico y rendidor con caramelo casero y pasas o esencia de vainilla.</p>
+                        </div>
+                        <div class="tarjeta-receta">
+                            <h3>Tiramisú</h3>
+                            <p>Clásico postre italiano a base de café, vainillas y crema suave.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a target="_blank" rel="noopener noreferrer"
+            href="https://alicante.com.ar/receta/206-receta-flan-casero-sin-tacc/"><strong>Fuente de la Receta:
+                Alicante</strong></a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Flan &amp; Postres Caseros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-contenido">
+            <a href="index.html" class="marca">Flan &amp; Postres Caseros</a>
+            <button type="button" id="btn-menu" class="btn-menu" aria-label="Abrir menú"
+                aria-expanded="false">☰</button>
+            <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="productos.html" class="nav-link">Productos</a>
+                <a href="nosotros.html" class="nav-link">Nosotros</a>
+                <a href="galeria.html" class="nav-link">Galería</a>
+                <a href="contacto.html" class="nav-link activo" aria-current="page">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="catalogo-encabezado">
+            <h1>Contacto</h1>
+            <p>Envianos tu consulta sobre pedidos o recetas. Todos los campos son obligatorios.</p>
+        </section>
+
+        <section class="contacto-grid">
+            <form id="form-contacto" class="form-contacto" novalidate>
+                <label>Nombre
+                    <input type="text" id="nombre" minlength="3" required placeholder="Tu nombre">
+                    <small class="msg-campo"></small>
+                </label>
+                <label>Email
+                    <input type="email" id="email" required placeholder="tu@email.com">
+                    <small class="msg-campo"></small>
+                </label>
+                <label>Asunto
+                    <input type="text" id="asunto" minlength="3" required placeholder="Pedido o consulta">
+                    <small class="msg-campo"></small>
+                </label>
+                <label>Mensaje
+                    <textarea id="mensaje" rows="4" minlength="10" required
+                        placeholder="Contanos qué necesitás..."></textarea>
+                    <small class="msg-campo"></small>
+                </label>
+                <button type="submit" class="btn-cta">Enviar mensaje</button>
+                <p id="form-estado" class="form-estado" aria-live="polite"></p>
+            </form>
+
+            <div class="mapa-caja">
+                <h2>Dónde estamos</h2>
+                <p>25 de Mayo 1973, Guaymallén, Dorrego, Mendoza</p>
+                <iframe class="mapa" title="Ubicación en mapa" width="100%" height="280" loading="lazy"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-68.8176742,-32.9028815,-68.8116742,-32.8968815&amp;layer=mapnik&amp;marker=-32.8998815,-68.8146742"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a target="_blank" rel="noopener noreferrer"
+            href="https://alicante.com.ar/receta/206-receta-flan-casero-sin-tacc/"><strong>Fuente de la Receta:
+                Alicante</strong></a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

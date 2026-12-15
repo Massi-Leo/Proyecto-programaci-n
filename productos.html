@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos y Postres Caseros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-contenido">
+            <a href="index.html" class="marca">Flan &amp; Postres Caseros</a>
+            <button type="button" id="btn-menu" class="btn-menu" aria-label="Abrir menú"
+                aria-expanded="false">☰</button>
+            <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="productos.html" class="nav-link activo" aria-current="page">Productos</a>
+                <a href="nosotros.html" class="nav-link">Nosotros</a>
+                <a href="galeria.html" class="nav-link">Galería</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="catalogo-encabezado">
+            <h1>Nuestros Postres Caseros</h1>
+            <p>Filtrá por categoría o hacé clic en cada producto para ver los detalles.</p>
+            <div class="filtros-catalogo">
+                <button type="button" class="btn-filtro activo" data-cat="todos">Todos</button>
+                <button type="button" class="btn-filtro" data-cat="clasicos">Clásicos</button>
+                <button type="button" class="btn-filtro" data-cat="sin-horno">Sin Horno</button>
+                <button type="button" class="btn-filtro" data-cat="tartas">Tartas y Masas</button>
+            </div>
+        </section>
+
+        <section class="catalogo-grid" aria-label="Catálogo de productos">
+            <article class="card" data-cat="clasicos">
+                <img src="Carrucel/imagen_1.jpg" alt="Flan de Huevo Casero">
+                <div class="card-body">
+                    <span class="tag">Clásicos</span>
+                    <h2>Flan de Huevo Casero</h2>
+                    <p class="precio">$4.500 / $14.000</p>
+                    <div class="detalle oculto">
+                        <p>Textura suave cocida a baño María con caramelo líquido artesanal.</p>
+                        <p><strong>Ingredientes:</strong> Huevos, leche, azúcar y vainilla. (8 porciones)</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-cat="sin-horno">
+                <img src="imagenes/chocotorta.jpg" alt="Chocotorta Artesanal">
+                <div class="card-body">
+                    <span class="tag">Sin Horno</span>
+                    <h2>Chocotorta Artesanal</h2>
+                    <p class="precio">$5.200 / $18.500</p>
+                    <div class="detalle oculto">
+                        <p>Capas de galletitas de chocolate con crema de dulce de leche y queso crema.</p>
+                        <p><strong>Presentación:</strong> Porción o torta entera de 10 porciones.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-cat="clasicos">
+                <img src="imagenes/budin_pan.jpg" alt="Budín de Pan al Caramelo">
+                <div class="card-body">
+                    <span class="tag">Clásicos</span>
+                    <h2>Budín de Pan al Caramelo</h2>
+                    <p class="precio">$4.000 / $13.000</p>
+                    <div class="detalle oculto">
+                        <p>Budín húmedo horneado lentamente con baño de caramelo dorado.</p>
+                        <p><strong>Ingredientes:</strong> Pan, leche, huevos, azúcar y vainilla. (8 porciones)</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-cat="sin-horno">
+                <img src="imagenes/tiramisu.jpg" alt="Tiramisú Clásico">
+                <div class="card-body">
+                    <span class="tag">Sin Horno</span>
+                    <h2>Tiramisú Clásico</h2>
+                    <p class="precio">$5.800 / $21.000</p>
+                    <div class="detalle oculto">
+                        <p>Vainillas embebidas en espresso, crema de mascarpone y cacao amargo.</p>
+                        <p><strong>Presentación:</strong> Porción o fuente familiar de 8 porciones.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-cat="tartas">
+                <img src="imagenes/tarta_manzana.jpg" alt="Tarta de Manzana Casera">
+                <div class="card-body">
+                    <span class="tag">Tartas y Masas</span>
+                    <h2>Tarta de Manzana Casera</h2>
+                    <p class="precio">$4.800 / $16.500</p>
+                    <div class="detalle oculto">
+                        <p>Masa quebrada crocante con manzanas caramelizadas y toque de canela.</p>
+                        <p><strong>Presentación:</strong> Porción o tarta entera de 24 cm.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" data-cat="tartas">
+                <img src="imagenes/alfajores.jpg" alt="Alfajores de Maicena">
+                <div class="card-body">
+                    <span class="tag">Tartas y Masas</span>
+                    <h2>Alfajores de Maicena (x6)</h2>
+                    <p class="precio">$6.500</p>
+                    <div class="detalle oculto">
+                        <p>Tapitas tiernas rellenas con dulce de leche repostero y coco rallado.</p>
+                        <p><strong>Presentación:</strong> Caja por 6 unidades.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <a target="_blank" rel="noopener noreferrer"
+            href="https://alicante.com.ar/receta/206-receta-flan-casero-sin-tacc/"><strong>Fuente de la Receta:
+                Alicante</strong></a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

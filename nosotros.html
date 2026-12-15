@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Flan &amp; Postres Caseros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/nosotros.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-contenido">
+            <a href="index.html" class="marca">Flan &amp; Postres Caseros</a>
+            <button type="button" id="btn-menu" class="btn-menu" aria-label="Abrir menú"
+                aria-expanded="false">☰</button>
+            <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="productos.html" class="nav-link">Productos</a>
+                <a href="nosotros.html" class="nav-link activo" aria-current="page">Nosotros</a>
+                <a href="galeria.html" class="nav-link">Galería</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="catalogo-encabezado">
+            <h1>Sobre Nosotros</h1>
+            <p>Somos una cocina familiar dedicada a la pastelería tradicional argentina, rescatando recetas caseras con
+                ingredientes frescos y sin conservantes.</p>
+            <div class="filtros-catalogo">
+                <button type="button" class="btn-filtro activo" data-tab="tab-historia">Historia</button>
+                <button type="button" class="btn-filtro" data-tab="tab-elaboracion">Elaboración</button>
+            </div>
+        </section>
+
+        <section id="tab-historia" class="panel-tab">
+            <h2 class="titulo-seccion">Nuestra línea de tiempo</h2>
+            <ul class="linea-tiempo">
+                <li><strong>2020:</strong> Empezamos preparando flan casero para reuniones familiares en Buenos Aires.
+                </li>
+                <li><strong>2022:</strong> Sumamos tortas clásicas como chocotorta, budín de pan y tiramisú a pedido.
+                </li>
+                <li><strong>2025:</strong> Abrimos nuestro recetario y catálogo digital para compartir recetas y
+                    pedidos.</li>
+            </ul>
+        </section>
+
+        <section id="tab-elaboracion" class="panel-tab oculto">
+            <h2 class="titulo-seccion">Cómo trabajamos</h2>
+            <p>Cada postre se elabora en el día con huevos frescos, leche entera, dulce de leche repostero y caramelo
+                hecho a fuego lento en sartén.</p>
+        </section>
+
+        <section>
+            <h2 class="titulo-seccion">Nuestro equipo y cocina</h2>
+            <div class="tarjetas-recetas">
+                <article class="tarjeta-receta">
+                    <h3>Laura Gómez</h3>
+                    <p>Pastelera principal. Especialista en flanes a baño María y caramelos artesanales.</p>
+                </article>
+                <article class="tarjeta-receta">
+                    <h3>Martín Pérez</h3>
+                    <p>Encargado de tartas, masas quebradas y armado de pedidos para eventos.</p>
+                </article>
+                <article class="tarjeta-receta">
+                    <h3>Sofía Ruiz</h3>
+                    <p>Atención al cliente, fotografía gastronómica y gestión de recetas.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a target="_blank" rel="noopener noreferrer"
+            href="https://alicante.com.ar/receta/206-receta-flan-casero-sin-tacc/"><strong>Fuente de la Receta:
+                Alicante</strong></a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

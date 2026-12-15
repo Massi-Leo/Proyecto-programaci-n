@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería y Blog - Flan &amp; Postres Caseros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-contenido">
+            <a href="index.html" class="marca">Flan &amp; Postres Caseros</a>
+            <button type="button" id="btn-menu" class="btn-menu" aria-label="Abrir menú"
+                aria-expanded="false">☰</button>
+            <nav id="nav-principal" class="nav-principal" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="productos.html" class="nav-link">Productos</a>
+                <a href="nosotros.html" class="nav-link">Nosotros</a>
+                <a href="galeria.html" class="nav-link activo" aria-current="page">Galería</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="catalogo-encabezado">
+            <h1>Blog y Galería</h1>
+            <p>Tips de cocina y fotos de nuestras preparaciones. Hacé clic en cualquier tarjeta para leer la nota
+                completa.</p>
+        </section>
+
+        <section class="catalogo-grid" aria-label="Artículos y galería">
+            <article class="card">
+                <img src="Carrucel/imagen_2.jpg" alt="Flan sin burbujas">
+                <div class="card-body">
+                    <span class="tag">Consejo</span>
+                    <h2>Cómo lograr un flan liso y sin agujeros</h2>
+                    <div class="detalle oculto">
+                        <p>El secreto está en controlar que el agua del baño María no hierva fuerte y cubrir el molde
+                            con papel aluminio durante la cocción.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="Carrucel/imagen_3.jpg" alt="Punto justo del caramelo">
+                <div class="card-body">
+                    <span class="tag">Técnica</span>
+                    <h2>El punto exacto del caramelo</h2>
+                    <div class="detalle oculto">
+                        <p>Usá fuego moderado y retirá la sartén apenas tome color ámbar para evitar que se amargue al
+                            enfriarse.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card extra oculto">
+                <img src="imagenes/chocotorta.jpg" alt="Chocotorta en capas">
+                <div class="card-body">
+                    <span class="tag">Receta</span>
+                    <h2>Armado perfecto de chocotorta</h2>
+                    <div class="detalle oculto">
+                        <p>Mezclá partes iguales de queso crema y dulce de leche frío, y humedecé rápido las galletitas
+                            para que mantengan firmeza.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card extra oculto">
+                <img src="imagenes/tiramisu.jpg" alt="Tiramisú con cacao">
+                <div class="card-body">
+                    <span class="tag">Consejo</span>
+                    <h2>Reposo ideal para el tiramisú</h2>
+                    <div class="detalle oculto">
+                        <p>Dejalo refrigerar al menos 6 horas antes de espolvorear el cacao amargo para que la crema
+                            tome consistencia.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card extra oculto">
+                <img src="imagenes/tarta_manzana.jpg" alt="Tarta de manzana dorada">
+                <div class="card-body">
+                    <span class="tag">Horneado</span>
+                    <h2>Base crocante en tartas de fruta</h2>
+                    <div class="detalle oculto">
+                        <p>Enfriá la masa forrada en el molde 20 minutos antes de rellenar y horneá en la parte baja del
+                            horno.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card extra oculto">
+                <img src="imagenes/alfajores.jpg" alt="Alfajores de maicena">
+                <div class="card-body">
+                    <span class="tag">Tradición</span>
+                    <h2>Tapitas que se deshacen</h2>
+                    <div class="detalle oculto">
+                        <p>No amases de más la masa de maicena y retiralas del horno cuando la base apenas empiece a
+                            dorarse.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <div class="centro">
+            <button type="button" id="btn-cargar-mas" class="btn-cta">Cargar más</button>
+        </div>
+    </main>
+
+    <footer>
+        <a target="_blank" rel="noopener noreferrer"
+            href="https://alicante.com.ar/receta/206-receta-flan-casero-sin-tacc/"><strong>Fuente de la Receta:
+                Alicante</strong></a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
